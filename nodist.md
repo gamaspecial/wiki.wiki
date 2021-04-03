@@ -22,7 +22,8 @@ nodist
 
 バージョン設定
 ```
-nodist 14.16.0
+nodist global 14.16.0 <- 全体
+nodist local 14.16.0 <- 個別
 ```
 
 npmバージョン確認
