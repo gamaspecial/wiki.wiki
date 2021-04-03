@@ -27,9 +27,9 @@ assetやタグのsnippetを提供
 - Ruby Solargraph: https://marketplace.visualstudio.com/items?itemName=castwide.solargraph  
 Rubyのインテリセンスを強化
   - docker containerなど外部サーバーとして動かす
-- Ruby on Rails: https://marketplace.visualstudio.com/items?itemName=hridoy.rails-snippets
+- Ruby on Rails: https://marketplace.visualstudio.com/items?itemName=hridoy.rails-snippets  
 Railsのスニペットを提供
-- Rails DB Schema: https://marketplace.visualstudio.com/items?itemName=aki77.rails-db-schema
+- Rails DB Schema: https://marketplace.visualstudio.com/items?itemName=aki77.rails-db-schema  
 DB Schemaに沿って、モデルのカラム名を補完
-- endwise: https://marketplace.visualstudio.com/items?itemName=kaiwood.endwise
+- endwise: https://marketplace.visualstudio.com/items?itemName=kaiwood.endwise  
 endを自動挿入
