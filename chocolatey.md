@@ -1,0 +1,8 @@
+## １．chocolatey
+https://chocolatey.org/install#installing-chocolatey
+
+## ２．コマンドをコピー
+![image](https://user-images.githubusercontent.com/81812002/113470511-2f51f080-9491-11eb-9cce-d6f9c7a7dd44.png)
+
+## ３．PowerShellを管理者権限で実行
+
