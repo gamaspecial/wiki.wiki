@@ -1,0 +1,1 @@
+https://study-process-r.hatenablog.com/entry/2019/07/25/120000#-rails-new%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%AE%9F%E8%A1%8C
