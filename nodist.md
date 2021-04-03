@@ -1,6 +1,6 @@
 ## nodist コマンドもろもろ
 
-バージョン
+バージョン確認
 ```
 nodist -v
 ```
@@ -8,4 +8,36 @@ nodist -v
 インストール可能なバージョン確認
 ```
 nodist dist
+```
+
+指定バージョンをインストール
+```
+nodist + 14.16.0
+```
+
+インストール済み一覧
+```
+nodist
+```
+
+バージョン設定
+```
+nodist 14.16.0
+```
+
+npmバージョン確認
+```
+npm -v
+```
+
+[Node.jsリリース一覧](https://nodejs.org/ja/download/releases/)
+から対応するnpmの確認
+古かったら↓
+```
+nodist npm 6.14.11
+```
+
+npxインストール
+```
+npm i npx -g
 ```
