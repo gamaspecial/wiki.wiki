@@ -66,3 +66,7 @@ rails new Rails6.1_hands_on -T --skip-action-mailer --skip-action-mailbox --skip
 
 rails s
 ```
+
+```
+Webpacker successfully installed 🎉 🍰
+```
