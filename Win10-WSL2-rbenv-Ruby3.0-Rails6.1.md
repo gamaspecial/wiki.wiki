@@ -62,7 +62,7 @@ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/source
 sudo apt update && sudo apt install -y yarn
 
 # rails new まずは適当に
-rails new Rails6.1_hands_on -T --skip-action-mailer --skip-action-mailbox --skip-action-text --skip-active-storage
+rails new ${name} -T --skip-action-mailer --skip-action-mailbox --skip-action-text --skip-active-storage
 
 rails s
 ```
